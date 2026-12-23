@@ -1,4 +1,4 @@
-<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Kota Padam 3D v5.4 — Malam Terakhir di Tepi Kapuas</title><style>
+<!doctype html><html lang="id"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Kota Padam 3D v5.5 — Malam Terakhir di Tepi Kapuas</title><style>
 *{box-sizing:border-box}body{margin:0;background:#0c1728;color:#edf5ff;font:17px/1.5 system-ui,sans-serif}main{max-width:1100px;margin:auto;padding:16px}header,section,details{background:#16263b;border:1px solid #38516d;border-radius:16px;padding:18px;margin-bottom:14px}h1,h2,h3,p{margin:0 0 12px}h1{font-size:clamp(25px,5vw,40px);line-height:1.1}small{color:#c1d5e9}button,select{font:inherit;color:#fff;background:#294563;border:1px solid #7795b5;border-radius:9px;padding:10px 15px;min-height:48px;cursor:pointer}button:hover,button[aria-pressed=true]{background:#126b79}button:disabled{opacity:.5;cursor:default}button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid #ffda79;outline-offset:3px}nav,.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:10px 0}.grid{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:14px}.grid>*{min-width:0}canvas{width:100%;height:auto;display:block;background:#0a1525;border-radius:12px;touch-action:none}label{display:block;margin:10px 0}input[type=range]{width:100%;height:34px;accent-color:#54d9ca}output{color:#ffda79;font-weight:bold}.guide{display:flex;gap:14px;align-items:center}.guide svg{width:74px;flex:none}.stars{color:#ffda79}.muted{color:#bcd0e5}.projector{font-size:23px}.projector main{max-width:1500px}.projector button{font-size:21px}.answer{display:block;width:100%;text-align:left;margin:8px 0}.good{color:#79efbd}.bad{color:#ffb4a9}summary{cursor:pointer;padding:8px}footer{font-size:.85em;color:#bcd0e5} [hidden]{display:none!important}@media(max-width:720px){.grid{grid-template-columns:1fr}main{padding:10px}header,section{padding:12px}nav button{flex:1 1 40%}}
 body{background:radial-gradient(ellipse at top,#254764,#0c1728 65%)}header{background:linear-gradient(125deg,#244762,#14253a);border-top:3px solid #54d9ca}.guide{background:linear-gradient(110deg,#23485c,#16263b)}.guide svg{width:clamp(95px,18vw,150px)}#levels p{padding:12px;background:#20374e;border:1px solid #476681;border-radius:12px;margin:10px 0}#levels button{background:#17616c}#levels button:disabled{background:#294563}#strategy{padding:12px;background:#203b50;border-radius:10px;border-left:4px solid #54d9ca}progress{width:100%;height:20px;accent-color:#54d9ca}#result{position:relative;overflow:hidden;border-color:#e7bd63;background:#21483f}.sparks{position:absolute;inset:0;pointer-events:none}.sparks i{position:absolute;left:50%;top:50%;width:7px;height:7px;background:#ffda79;border-radius:50%;animation:burst .9s ease-out forwards}@keyframes burst{to{transform:translate(var(--dx),var(--dy));opacity:0}}@media(prefers-reduced-motion:reduce){.sparks{display:none}}@media(max-width:420px){.guide svg{width:90px}.guide{gap:9px}} 
 body{background:#061322;color:#eff6ff;font:16px/1.5 system-ui,sans-serif}main{max-width:1240px;padding:16px 3vw}header{display:flex;align-items:center;flex-wrap:wrap;gap:10px;background:none;border:0;padding:0;margin:0 0 15px}header strong{margin-right:auto;letter-spacing:.12em;font-size:.84em;color:#9df4ea;display:flex;align-items:center;gap:10px}header svg{width:39px}button,select{background:#122b41;border:1px solid #32526b;font-weight:650;touch-action:manipulation;padding:9px 14px}button:hover,button[aria-pressed=true]{background:#174653;border-color:#55cabb}nav{width:100%;margin:0;gap:5px}nav button{flex:auto;background:transparent;border-color:transparent;color:#bfd2e5}nav button[aria-pressed=true]{color:#acfff1}#adventure{padding:0;background:transparent;border:none}#adventure:not([hidden])~.guide{display:none}
@@ -649,7 +649,49 @@ body.cover53 #adventure{margin-top:0;padding-top:0}
 #panel .post53{font-size:14px}
 #panel .card:has(#lampMsg53) .row{display:flex;flex-wrap:wrap}
 #panel .card:has(#lampMsg53) .row button{flex:1 1 140px}
-.clue54{border:1px solid #408187;background:#0b2c40;color:#e3fcff;border-radius:14px;padding:0 12px;margin:10px 0}.clue54 summary{cursor:pointer;padding:13px 0;min-height:46px;color:#ffdc87;font-weight:750}.clue54[open]{border-color:#68edce}.reason54 button{margin:4px;white-space:normal;min-height:44px}.reason54{background:#102f45;border-radius:12px;padding:10px;margin:6px auto}.reason54[hidden]{display:none}</style><main><header><strong><svg viewBox="0 0 44 44" fill="none" stroke="#76eada" stroke-width="3"><circle cx="22" cy="22" r="20"/><path d="M5 22Q13 1 22 22T39 22"/></svg> FISIKA XII · KAPUAS</strong><div id="mixer"><button id="sound" aria-pressed="true">Aktifkan suara</button><label>Volume <input type="range" min="0" max="100" value="24" id="volume"></label><output id="volText">24%</output></div><button id="project" aria-pressed="false">Mode proyektor</button><button id="classFullscreen" type="button">Layar penuh kelas</button><nav><button data-tab="adventure">Petualangan 3D</button><button data-tab="mission">Bengkel Pak Guru</button><button data-tab="faraday">Faraday–Lenz</button><button data-tab="generator">Generator AC</button><button data-tab="quiz">Uji Sertifikasi Teknisi</button></nav></header><div id="criticalEdge" aria-hidden="true"></div><div id="panelNotice" role="alert" aria-live="assertive"></div>
+.clue54{border:1px solid #408187;background:#0b2c40;color:#e3fcff;border-radius:14px;padding:0 12px;margin:10px 0}.clue54 summary{cursor:pointer;padding:13px 0;min-height:46px;color:#ffdc87;font-weight:750}.clue54[open]{border-color:#68edce}.reason54 button{margin:4px;white-space:normal;min-height:44px}.reason54{background:#102f45;border-radius:12px;padding:10px;margin:6px auto}.reason54[hidden]{display:none}#play .objective{flex-wrap:nowrap;align-items:center;background:linear-gradient(110deg,#163c49,#0c2233);border-bottom:1px solid #457579}
+#play .objective #board24{flex:1 1 auto;min-width:0;font-size:clamp(13px,1.6vw,19px);color:#fff;font-weight:750;line-height:1.2}
+#play .objective #direction{flex:none;display:flex;align-items:center;gap:6px;white-space:nowrap}
+#play #direction #arrow{display:grid;place-items:center;color:#112131;background:#ffce58;border-radius:50%;font:bold 25px/1 Arial;width:32px;height:32px;box-shadow:0 0 10px #ffc34544}
+#play #direction.at55 #arrow{background:#6bf8c6;transition:none}
+#play #direction[hidden],#play.first55 #radio,#play.first55 .quick,#play.first55 #comboHUD{display:none!important}
+#play.first55[data-view=walk] .arena{flex:1}
+.begin55 summary,.try55 summary{padding:12px 4px;cursor:pointer;color:#9bf4e1}
+.begin55 details,.try55 details{margin-top:8px}
+.begin55 h2,.try55 h2{font-size:clamp(18px,2.4vw,26px);margin:4px 0 10px}
+#panel .try55 h2{position:sticky;top:0;background:#0b2134;padding:6px;border-radius:8px;z-index:3}
+.try55 #beat{margin:8px 0 0;width:100%;min-height:44px}
+.try55 .pred52{padding:10px;margin:0}
+.try55 #compare52{line-height:1.25}
+.try55 .cinema{margin-top:10px}
+#play.first55 #panel .try55{padding:8px 12px}
+@media(orientation:landscape) and (max-height:540px){
+ #play .objective #direction{padding:2px 8px}
+ #play #direction #arrow{width:26px;height:26px;font-size:21px}
+ .begin55 .chapterArt{height:24vh;min-height:0}
+ .begin55 .chapterArt img{height:100%}
+ .try55 .pred52{padding:5px 10px}
+ .try55 .pred52 label{margin:0}
+ .try55 .pred52 input{min-height:32px}
+ .try55 h2{margin:0}
+}
+main:has(#adventure:not([hidden]) #play:not([hidden]))>header{display:none!important}
+#play .arena.flat #map{width:100%!important;max-width:100%!important;height:100%!important;max-height:100%!important;object-fit:contain}
+#play.first55[data-view=walk] #dots28{display:none}
+#play.first55 .objective #board24{padding-left:9px}
+#play.first55 .objective #direction{min-width:86px}
+@media(max-height:540px),(max-width:850px){
+ body:has(#adventure:not([hidden]) #play.first55:not([hidden])) #tools{margin-top:8px}
+}
+#play #panel #workStage{height:clamp(144px,23dvh,240px)}
+#play #panel #workStage #world3d{width:100%!important;height:100%!important;min-height:0!important}
+@media(orientation:landscape) and (max-height:540px) and (min-width:610px){
+ #play #panel .try55:has(#workStage:not([hidden])){display:grid;grid-template-columns:55% minmax(0,1fr);column-gap:12px}
+ .try55 h2,.try55 details{grid-column:1/-1}
+ .try55 .pred52{grid-column:1;grid-row:2}
+ #play #panel .try55 #workStage{margin:0;grid-column:2;grid-row:2;height:100%;max-height:180px;min-height:135px}
+}
+</style><main><header><strong><svg viewBox="0 0 44 44" fill="none" stroke="#76eada" stroke-width="3"><circle cx="22" cy="22" r="20"/><path d="M5 22Q13 1 22 22T39 22"/></svg> FISIKA XII · KAPUAS</strong><div id="mixer"><button id="sound" aria-pressed="true">Aktifkan suara</button><label>Volume <input type="range" min="0" max="100" value="24" id="volume"></label><output id="volText">24%</output></div><button id="project" aria-pressed="false">Mode proyektor</button><button id="classFullscreen" type="button">Layar penuh kelas</button><nav><button data-tab="adventure">Petualangan 3D</button><button data-tab="mission">Bengkel Pak Guru</button><button data-tab="faraday">Faraday–Lenz</button><button data-tab="generator">Generator AC</button><button data-tab="quiz">Uji Sertifikasi Teknisi</button></nav></header><div id="criticalEdge" aria-hidden="true"></div><div id="panelNotice" role="alert" aria-live="assertive"></div>
 <section id="adventure">
 <output id="award28" aria-live="polite"></output><div id="home"></div><div id="play" hidden>
 <div id="projectFlag" hidden>Proyektor · Waktu dan beban dibekukan. <button id="exitProject">Matikan proyektor</button></div><div class="bar"><strong id="place"></strong><span id="timer"></span><span id="health"></span><span id="power"></span><div class="quick"><button id="quickSound">Aktifkan suara</button><input type="range" id="quickVol" aria-label="Volume permainan" min="0" max="100" value="24"></div><button id="lesson">Materi</button><button id="menu24">Menu</button><button id="pauseTalk" aria-label="Jeda diskusi">Jeda</button></div>
@@ -663,7 +705,7 @@ body.cover53 #adventure{margin-top:0;padding-top:0}
 <section class="guide"><svg viewBox="0 0 80 90" role="img" aria-label="Ilustrasi Pak Guru"><rect width="80" height="90" rx="14" fill="#294563"/><path d="M9 90V74Q40 46 71 74V90" fill="#48b9b1"/><rect x="31" y="50" width="18" height="20" rx="5" fill="#dca77e"/><ellipse cx="40" cy="35" rx="23" ry="28" fill="#edbd95"/><path d="M17 32Q8 1 40 5Q72 3 63 32L54 17Q34 27 17 32" fill="#182333"/><g fill="none" stroke="#17283c" stroke-width="3"><rect x="20" y="31" width="17" height="12" rx="4"/><rect x="43" y="31" width="17" height="12" rx="4"/><path d="M37 36H43M33 51Q40 64 47 51"/></g></svg><div><strong>Pak Guru • Pemandu misi</strong><p id="guide">Pilih misi pertama atau jelajahi laboratorium bebas.</p></div></section>
 <section id="mission"><strong id="score"></strong><h2>Peta misi</h2><canvas id="city" width="800" height="180" role="img" aria-label="Kota yang menyala sesuai kemajuan misi"></canvas><div id="levels"></div><button id="reset">Reset pencapaian</button></section>
 <section id="lab" hidden><div class="grid"><div><h2 id="labTitle"></h2><canvas id="scene" width="800" height="400" tabindex="0" aria-label="Simulasi magnet atau generator. Gunakan panah kiri kanan untuk menggerakkan magnet."></canvas><p id="readout" aria-live="off"></p><canvas id="graph" width="800" height="220" role="img" aria-label="Grafik GGL terhadap waktu"></canvas></div><div><h3>Kontrol eksperimen</h3><div id="controls"></div><div class="row"><button id="auto">Gerak otomatis</button><button id="stop">Berhenti</button></div><p id="concept"></p><div id="strategy" hidden><strong id="hint"></strong><p id="distance"></p><progress id="meter" max="100" value="0" aria-label="Kedekatan target"></progress></div><details open><summary>Rumus dan satuan SI</summary><div id="formula"></div></details></div></div></section>
-<section id="quiz" hidden><h2 id="quizTitle">Kuis konsep</h2><p id="qprogress"></p><h3 id="question"></h3><div id="answers"></div><p id="feedback" role="status"></p><button id="next" hidden>Berikutnya</button><button id="retry">Ulangi kuis</button></section><section id="result" hidden aria-live="polite"></section><dialog id="about51" aria-labelledby="profile51"><div class="tag">Kota Padam 3D · v5.4</div><h2 id="profile51">Tentang / Profil Pengembang</h2><p>M. Arya Dwi Saputra, S.Pd — SMAN 1 Pangkalan Banteng — 2026</p><form method="dialog"><button class="primary" autofocus>Tutup</button></form></dialog></main><script>'use strict';window.addEventListener('keydown',e=>{const a=document.getElementById('about51');if(!a?.open&&document.getElementById('hub52')?.open){e.stopImmediatePropagation();if(e.key==='Escape'){e.preventDefault();document.getElementById('hub52').close()}return}if(a?.open){e.stopImmediatePropagation();if(e.key==='Escape'){e.preventDefault();a.close()}}},true);'use strict';
+<section id="quiz" hidden><h2 id="quizTitle">Kuis konsep</h2><p id="qprogress"></p><h3 id="question"></h3><div id="answers"></div><p id="feedback" role="status"></p><button id="next" hidden>Berikutnya</button><button id="retry">Ulangi kuis</button></section><section id="result" hidden aria-live="polite"></section><dialog id="about51" aria-labelledby="profile51"><div class="tag">Kota Padam 3D · v5.5</div><h2 id="profile51">Tentang / Profil Pengembang</h2><p>M. Arya Dwi Saputra, S.Pd — SMAN 1 Pangkalan Banteng — 2026</p><form method="dialog"><button class="primary" autofocus>Tutup</button></form></dialog></main><script>'use strict';window.addEventListener('keydown',e=>{const a=document.getElementById('about51');if(!a?.open&&document.getElementById('hub52')?.open){e.stopImmediatePropagation();if(e.key==='Escape'){e.preventDefault();document.getElementById('hub52').close()}return}if(a?.open){e.stopImmediatePropagation();if(e.key==='Escape'){e.preventDefault();a.close()}}},true);'use strict';
 // KONFIGURASI GURU: ubah target, parameter awal, dan bank soal di sini.
 const CONFIG={faraday:{N:200,B:0.5,v:1,area:0.01,width:0.35},generator:{N:100,B:0.5,A:0.01,f:50},lamp:1.5,missionGenerator:{N:100,B:0.5,A:0.01,f:50},target:5,tolerance:0.2,cityTarget:220,cityTolerance:15,hold:4,levels:['Percikan Energi','Pemburu Tegangan','Detektif Lenz','Pembangkit Kota','Master Elektromagnetik'],goals:['Gerakkan magnet hingga |ε| ≥ 1,5 V.','Capai |ε| sekitar 5 V (±20%).','Jawab empat soal arah arus Lenz.','Atur tegangan efektif generator ke 220 ± 15 V selama 4 detik.','Jawab sepuluh soal campuran; minimal delapan benar.'],explanations:['Perubahan fluks menghasilkan GGL; magnet diam tidak menghasilkan GGL.','GGL meningkat jika jumlah lilitan atau laju perubahan fluks meningkat.','Arus induksi menentang perubahan fluks, bukan selalu medan awal.','Generator mengubah energi mekanik menjadi listrik AC. Tegangan efektif sinus = εmaks/√2.','Faraday menentukan besar GGL, Lenz menentukan arahnya. Generator menerapkan keduanya.'],questions:[['Kutub U mendekati kumparan. Dilihat dari sisi magnet, arah arus induksi?',['Berlawanan arah jarum jam','Searah jarum jam','Tidak ada arus'],0,'Muka kumparan menjadi U untuk menolak pendekatan kutub U.'],['Kutub U menjauh. Dilihat dari sisi magnet, arah arus?',['Berlawanan arah jarum jam','Searah jarum jam','Tidak ada arus'],1,'Muka kumparan menjadi S untuk menarik kutub U yang menjauh.'],['Magnet diam terhadap kumparan. GGL?',['Maksimum','Nol','Selalu negatif'],1,'Fluks tidak berubah.'],['Jumlah lilitan dilipatgandakan, laju perubahan fluks sama. GGL?',['Dua kali','Setengah','Tetap'],0,'GGL sebanding dengan N.'],['Satuan fluks magnetik?',['Tesla','Weber','Volt'],1,'Fluks = B A cos θ, satuannya Wb.'],['Pada generator AC, GGL maksimum saat…',['Fluks maksimum','Fluks nol','Kumparan berhenti'],1,'Laju perubahan fluks maksimum saat fluks nol.'],['Frekuensi generator dua kali, parameter lain tetap. GGL maksimum?',['Tetap','Setengah','Dua kali'],2,'εmaks = NBA 2πf.'],['Fungsi cincin geser pada generator AC?',['Menyalurkan arus ke rangkaian luar','Mengubah AC menjadi DC','Menghentikan putaran'],0,'Cincin geser dan sikat mempertahankan sambungan listrik saat kumparan berputar.'],['Kutub S mendekat. Dilihat dari sisi magnet, arah arus?',['Searah jarum jam','Berlawanan arah jarum jam'],0,'Muka kumparan menjadi S untuk menolak kutub S.'],['Kutub S menjauh. Dilihat dari sisi magnet, arah arus?',['Searah jarum jam','Berlawanan arah jarum jam'],1,'Muka kumparan menjadi U untuk menarik kutub S.']]};
 const $=id=>document.getElementById(id), fmt=(n,d=2)=>Number(n).toLocaleString('id-ID',{minimumFractionDigits:d,maximumFractionDigits:d}), clamp=(x,a,b)=>Math.max(a,Math.min(b,x));
@@ -1487,6 +1529,7 @@ function resolveSwing(d,fluxChange){
  if(v+1e-9<goal){releaseBeat();spaceSwing=false;$('lastSwing').textContent='Ayunan terakhir '+fmt(v)+' V · Kini diam 0 V';say('Tambah lilitan atau persingkat ayunan. Untuk menahan tombol, coba '+[200,300,0,0,0,320][n]+' lilitan.');beep(false);return}
  combo++;beep()
  let calc=(s.note52||'')+`Tempo ${fmt(1/d,2)} ayunan/s · Δt = ${fmt(d,3)} s. |ε| = ${coil} × ${fmt(fluxChange,4)} / ${fmt(d,3)} ≈ ${fmt(v)} V. Saat fluks tetap, ε = 0 V.`
+ if(!n)return win(s.note52+'Gerak magnet mengubah fluks sehingga timbul GGL. Saat magnet diam, GGL kembali nol.')
  if(n!==5)return win(calc)
  s.step=1;save();lenz(calc)
 }
@@ -1500,16 +1543,14 @@ function sceneMode(p){
  cue='';audioBus.stop('machine');thunderAt=-1;glint=0
  
  if(p!=='gen')online=false
- phase=p;hudStamp=0;$('board24').hidden=p!=='walk';$('back').textContent=p==='gen'?'Mundur ke lokasi':'Judul';resetInput();previous=performance.now();home.hidden=p!=='home';play.hidden=!home.hidden;arena.hidden=p!=='walk';$('direction').hidden=arena.hidden;panel.hidden=p==="walk"||p==="home";$('rotate').hidden=arena.hidden;$('restartChapter').hidden=$('back').hidden=!home.hidden;$('tools').hidden=false
+ phase=p;play.classList.toggle('first55',n===0);play.dataset.view=p;hudStamp=0;$('board24').hidden=p!=='walk';$('back').textContent=p==='gen'?'Mundur ke lokasi':'Judul';resetInput();previous=performance.now();home.hidden=p!=='home';play.hidden=!home.hidden;arena.hidden=p!=='walk';$('direction').hidden=arena.hidden;panel.hidden=p==="walk"||p==="home";$('rotate').hidden=arena.hidden;$('restartChapter').hidden=$('back').hidden=!home.hidden;$('tools').hidden=false
 }
 function card(html,...buttons){sceneMode('home');
  if(results.filter(Boolean).length===6&&/Kuis akhir|Ulangi kuis akhir|Enam lokasi pulih|Fajar di Tepi Kapuas|Lokasi pulih ·/.test(html)){cue='final';home.classList?.add('sunrise');home.style.setProperty?.('--dawn28','url('+art.fajar+')')}
  home.innerHTML='<div class="card">'+html+'<div class="row"></div></div>';home.querySelector('.row').append(...buttons);stats();topGame()}
 function title(){
  v47ResultSnapshot=null;failed=false;sceneMode('home');cue='title';stats()
- home.innerHTML=`<div id="cover">${img('keyart_kapuas','')}<div class="coverRain" aria-hidden="true"></div><div class="copy"><div class="tag">KAPUAS &nbsp; / &nbsp; 23.47 WIB &nbsp; · &nbsp; V5.4</div><h1>Kota<br> Padam <span>3D</span></h1><h2>Malam Terakhir di Tepi Kapuas</h2><p class="story51">Badai memadamkan kota. Sebagai Raka, nyalakan kembali enam lokasi di tepi Kapuas sebelum fajar.</p>
-<div class="goals51"><strong>Tujuanmu</strong><ol><li>Ikuti panah menuju cahaya emas.</li><li>Kumpulkan kristal dan buka panel.</li><li>Selesaikan percobaan untuk memulihkan listrik.</li></ol></div>
-<p class="controls-hint"><b>Gerak</b> Joystick atau WASD · <b>Kamera</b> Seret<br><b>Aksi</b> E · <b>Lompat</b> Spasi · <b>Bantu jalan</b> Otomatis</p></div></div>`
+ home.innerHTML=`<div id="cover">${img('keyart_kapuas','')}<div class="coverRain" aria-hidden="true"></div><div class="copy"><div class="tag">KAPUAS &nbsp; / &nbsp; 23.47 WIB &nbsp; · &nbsp; V5.5</div><h1>Kota<br> Padam <span>3D</span></h1><h2>Malam Terakhir di Tepi Kapuas</h2><p class="story51">Badai memadamkan kota. Bantu Raka menyalakan enam lokasi sebelum fajar.</p></div></div>`
  let a=home.querySelector('.copy')
  {a.append(btn(results.some(Boolean)?'Petualangan baru →':'Mulai petualangan →',fresh,true),btn('Cara main',help));if(results.some(Boolean))a.append(btn('Lanjutkan',()=>{let i=C.findIndex((v,i)=>!results[i]);i<0?ending():intro(i)}))}
  if(!gl)a.append(' WebGL tidak tersedia. Petualangan memakai peta 2D.')
@@ -1868,12 +1909,28 @@ function mini(){
  }
  rect(g.x,g.z,.7,.7,g.crystal?'#eeadff':'#ffcc65')
  m.strokeStyle='#ffd484';m.lineWidth=.14;m.beginPath();m.arc(g.x,g.z,1.8,0,7);m.stroke()
- m.setTransform(1,0,0,1,240,240);m.fillStyle='#68ffdf';m.beginPath();m.moveTo(0,-20);m.lineTo(15,13);m.lineTo(0,7);m.lineTo(-15,13);m.fill()
+ m.setTransform(1,0,0,1,240,240);m.rotate(yaw-pose55.a);m.fillStyle='#68ffdf';m.beginPath();m.moveTo(0,-20);m.lineTo(15,13);m.lineTo(0,7);m.lineTo(-15,13);m.fill()
 }
 
+// Model menghadap -Z. Simpan arah dunia, terpisah dari orbit kamera.
+let pose55=null;
+function orient55(){
+ const now=performance.now();
+ if(!pose55||pose55.chapter!==n||pose55.state!==s){
+  const g=target(),a=Math.atan2(s.x-g.x,s.z-g.z);
+  pose55={state:s,chapter:n,a,goal:a,x:s.x,z:s.z,at:now,view:movie}
+ }
+ const p=pose55,dt=Math.max(0,Math.min(.045,(now-p.at)/1000)),dx=s.x-p.x,dz=s.z-p.z;
+ if(!movie&&p.view===movie&&Math.hypot(dx,dz)>.0001&&Math.hypot(dx,dz)<2.5)p.goal=Math.atan2(-dx,-dz);
+ // Saat bekerja Raka menghadap kumparan, lalu menoleh ke pemain pada perayaan.
+ const goal=movie==='restore'?Math.PI:movie==='work'?-2.1:p.goal;
+ const diff=Math.atan2(Math.sin(goal-p.a),Math.cos(goal-p.a));
+ p.a+=clamp(diff*(1-Math.exp(-12*dt)),-8*dt,8*dt);
+ p.x=s.x;p.z=s.z;p.view=movie;p.at=now
+}
 function render(){
  if((phase!=='walk'&&!movie)||root.hidden)return
- if(!movie)mini();if(!gl)return
+ orient55();if(!movie)mini();if(!gl)return
  let r=canvas.getBoundingClientRect(),scale=pixelScale(r.width,r.height,devicePixelRatio,innerWidth<760),W=Math.max(1,Math.floor(r.width*scale)),H=Math.max(1,Math.floor(r.height*scale))
  if(canvas.width!==W||canvas.height!==H){canvas.width=W;canvas.height=H}
  lastWidth=canvas.clientWidth
@@ -1957,7 +2014,7 @@ function render(){
  glows.length=0;drawSpirit(t)
  /* cincin penanda kaki Raka; terpisah dari bayangan avatar */
  if(!movie){for(let j=0;j<32;j++){let a=j*Math.PI/16;let r=.78+.035*Math.sin(t*4);box(x+Math.cos(a)*r,.105,z+Math.sin(a)*r,.075,.028,.075,j%4===0?[1,.92,.49,1]:[.23,.91,.82,.94])}}
- drawRaka(x,z,t,angle+Math.PI) /* avatar menghadap sasaran; kamera berada di belakangnya */
+ drawRaka(x,z,t,pose55.a)
  weatherDraw(W,H)
 }
 
@@ -1974,7 +2031,7 @@ function loop(now){
  if(phase==='walk'&&timed){for(let t=dt;t>0&&phase==='walk';t-=.025)move(Math.min(.025,t));if(timed&&phase==='walk')hunt43(Math.min(.1,dt));if(now-stamp>=30&&phase==='walk')render()}
  else if(phase==='faraday'&&(spaceSwing||beatId!==null)&&now>=repeatAt){rhythm(repeatAt);if(spaceSwing||beatId!==null)repeatAt+=300}
  else if(phase==='gen'&&!projecting&&online)for(let t=dt;t>0&&phase==='gen';t-=.025)regulate(Math.min(.025,t),t<=.025)
- if(now-stamp>=30){stamp=now;if(!play.hidden&&phase==='walk')hud()}
+ if(!movie&&now-stamp>=30){stamp=now;if(!play.hidden&&phase==='walk')hud()}
  }
  }
  }
@@ -2814,7 +2871,7 @@ runAV=function(now){
 const restart42=intro
 intro=function(i){ping42=0;restart42(i)}
 function results42(){
- return ['Kota Padam 3D v5.4 · Fisika XII',grade(),'Kuis akhir lulus · 3/3 pada percobaan terakhir',
+ return ['Kota Padam 3D v5.5 · Fisika XII',grade(),'Kuis akhir lulus · 3/3 pada percobaan terakhir',
  'Rekor terbaik per bab',...C.map((v,i)=>(i+1)+'. '+v.name+' · '+results[i].stars+'/3 bintang · '+results[i].score+' poin'),
  'Total · '+sum('stars')+'/18 bintang · '+sum('score')+' poin','Waktu jelajah sesi · '+fmt(v30TotalTime,1)+' detik'].join('\n')
 }
@@ -3527,7 +3584,7 @@ v40Answer=function(choice,i,wrong){
 };
 const v49FreshBase=fresh;
 fresh=function(...args){v49QuizMistakes.clear();v49QuizScored.clear();try{sessionStorage.removeItem('kp49QuizLedger')}catch(_){}return v49FreshBase.apply(this,args)};
-document.title='Kota Padam 3D v5.4 · Fisika Kelas XII';
+document.title='Kota Padam 3D v5.5 · Fisika Kelas XII';
 
 // ====================== KOTA PADAM 3D v5.0 ======================
 // 1) Angin bab 3: satu hembusan memiliki satu arah stereo dan visual selama
@@ -3674,7 +3731,7 @@ generator=function(...args){
  panel.scrollTop=0;return ret;
 };
 
-// v5.4 • Penyimpanan kampanye lokal dan kode lintas perangkat
+// v5.5 • Penyimpanan kampanye lokal dan kode lintas perangkat
 const key52='KotaPadam3D.progres.v52',concepts52=['Perubahan fluks','Lilitan dan GGL','Arah arus Lenz','Tegangan terminal'];
 let record52=null,live52=false,busy52=false,notice52='',last52='',stage52='walk',next52=false;
 let learn52=concepts52.map(()=>[0,0]);
@@ -3908,7 +3965,7 @@ title=function(){
  }
 };
 
-// v5.4 • Kriteria, bengkel sekolah dan pos relai
+// v5.5 • Kriteria, bengkel sekolah dan pos relai
 const theme53=['Fluks dan gerak','Lilitan dan GGL','Arah arus induksi','Kumparan cadangan','Tegangan efektif','Relai dan kompensasi'];
 const rule53=['Geser penanda prediksi lalu ayunkan magnet.','Prediksi GGL sebelum mengayun.','Buka empat gerbang dengan arah arus yang tepat.','Prediksi padam atau menyala dengan tepat, atau jelaskan koreksi setelah uji.','Atur kompensasi manual atau aktifkan Bantuan saat beban berubah.','Prediksi ayunan relai dan buka dua gerbang Lenz.'];
 function concept53(){return [s.used53===true,s.used53===true,s.step===4,s.schoolConcept===true,s.reg53===true,s.used53===true&&s.step===3][n]}
@@ -4088,6 +4145,68 @@ const mat53=lesson28;lesson28=()=>brief53(idx53())+mat53();
 const stageTab53=()=>document.body.classList.toggle('cover53',!root.hidden&&!home.hidden&&!!home.querySelector('#cover'));
 const watch53=new MutationObserver(stageTab53);
 watch53.observe(home,{childList:true,attributes:true,attributeFilter:['hidden']});watch53.observe(root,{attributes:true,attributeFilter:['hidden']});
+
+const introOld55=intro;
+intro=function(i){
+ introOld55(i);if(i!==0)return;
+ v30FinishDialog();
+ const card=home.querySelector('.card'),row=card.querySelector('.row'),art=card.querySelector('.chapterArt');
+ const extra=document.createElement('details');extra.innerHTML='<summary>Cerita dan bintang</summary>';
+ for(const el of [...card.children])if(el!==art&&el!==row&&!el.matches('h2,.tag,.dialog-hint,#intro42,.tip'))extra.append(el);
+ const h=document.createElement('h2');h.textContent='Nyalakan suar dermaga.';
+ card.replaceChildren(art,h,row,extra);card.classList.add('begin55');home.scrollTop=0;topGame()
+};
+const oldGuide55=guide;
+guide=function(){
+ oldGuide55();if(phase!=='walk')return;
+ const g=target(),ready=closeEnough(g,1.8),d=dist(g),item=g.crystal?'kristal':g.item===3?'magnet':g.item?'kawat':g.gate?'gerbang':!n?'suar':'panel';
+ const touch=navigator.maxTouchPoints>0||matchMedia('(pointer:coarse)').matches;
+ const act=g.item||g.crystal?'Ambil':'Buka';
+ let text=ready?(touch?'Ketuk “'+act+'” untuk '+item+'.':'Tekan E untuk '+(act==='Ambil'?'mengambil ':'membuka ')+item+'.'):route.length?'Menuju '+item+'…':(!n&&d>7.6?(touch?'Gerakkan joystick':'Tekan W')+' menuju suar.':'Ikuti panah ke '+item+'.');
+ if(!n&&!ready&&!route.length&&!touch&&d>7.6&&Math.cos(parseFloat($('arrow').style.transform.slice(7)))<.8)text='Ikuti panah dengan WASD.';
+ if($('board24').textContent!==text)$('board24').textContent=text;
+ $('distance3').textContent=fmt(d,1)+' m';
+ $('arrow').hidden=false;$('arrow').textContent=ready?'✓':'↑';
+ if(ready)$('arrow').style.transform='none';
+ $('direction').classList.toggle('at55',ready);
+ if(ready)$('act').textContent=act+(touch?'':' · E')
+};
+const farOld55=faraday;
+faraday=function(...args){
+ farOld55(...args);if(n!==0)return;
+ const card=panel.querySelector('.card'),title=card.querySelector('h2'),pred=card.querySelector('.pred52'),beat=$('beat'),row=card.querySelector('.row'),clue=card.querySelector('.clue54');
+ const more=document.createElement('details');more.innerHTML='<summary>Lilitan, meter dan cara lain</summary>';
+ const lab=$('workStage'),msg=$('compare52'),guess=$('guess52'),label=guess.parentElement;
+ label.firstChild.textContent='Perkiraanmu · ';
+ title.textContent='Capai GGL minimal 1,5 V.';
+ beat.textContent='Tahan AYUN';
+ const update=()=>{msg.textContent=s.mark53?'Tahan AYUN selama 0,3 detik.':'Geser untuk menebak tegangan.'};
+ guess.addEventListener('input',update);update();
+ const rail=$('rail52');pred.replaceChildren(label,msg,beat);
+ for(const el of [...card.children])if(![title,pred,clue,row,lab].includes(el)&&!el.matches('.tag'))more.append(el);
+ more.prepend(rail);more.append(row);
+ card.replaceChildren(title,pred,clue,lab,more);card.classList.add('try55');panel.scrollTop=0;
+ beat.addEventListener('pointerup',()=>{if(phase==='faraday'&&tapStart!==null&&!s.swings)msg.textContent='Ketuk lagi atau tahan AYUN.'})
+};
+const oldSwing55=resolveSwing;
+resolveSwing=function(...args){
+ const before=s.swings||0;oldSwing55(...args);
+ if(!n&&phase==='faraday'&&s.swings>before){
+  const v=coil*args[1]/args[0];
+  $('compare52').textContent=s.note52+(v>8.5?'Lewat batas 8,5 V. Ayunkan lebih lambat.':'Fluks berubah terlalu lambat. Coba ayunan lebih cepat.')
+ }
+};
+const result55=win;
+win=function(...args){
+ result55(...args);
+ if(n!==0||failed)return;
+ v30FinishDialog();
+ const card=home.querySelector('.card'),extra=document.createElement('details');
+ if(!card||!card.querySelector('.criteria53'))return;
+ extra.innerHTML='<summary>Rincian bintang dan skor</summary>';
+ for(const e of card.querySelectorAll(':scope > .soft,:scope > .criteria53,:scope > .dialog-hint'))extra.append(e);
+ card.append(extra)
+};
 
 v30Combo();title();requestAnimationFrame(loop);
 })();
